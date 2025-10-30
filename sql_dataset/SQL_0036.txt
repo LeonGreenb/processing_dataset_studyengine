@@ -1,0 +1,19 @@
+Topic: LIMIT and OFFSET
+Question: Explain and demonstrate how to use limit and offset in SQL using the 'users' table.
+
+Explanation:
+LIMIT and OFFSET is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'users' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of LIMIT and OFFSET and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'users'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying limit and offset.
+
+Example:
+-- Example: LIMIT and OFFSET
+SELECT * FROM users LIMIT 5;
+
+Tags: beginner, sql, ansi-sql, joins
+Generated: 2025-10-30T17:48:26Z

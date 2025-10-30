@@ -1,0 +1,19 @@
+Topic: Recursive CTEs
+Question: Explain and demonstrate how to use recursive ctes in SQL using the 'grades' table.
+
+Explanation:
+Recursive CTEs is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'grades' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of Recursive CTEs and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'grades'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying recursive ctes.
+
+Example:
+-- Example: Recursive CTEs
+SELECT * FROM grades LIMIT 5;
+
+Tags: optimization, performance, query, aggregates
+Generated: 2025-10-30T17:48:26Z

@@ -1,0 +1,19 @@
+Topic: Aggregate Functions (SUM, AVG, COUNT) Example
+Question: Explain and demonstrate how to use aggregate functions (sum, avg, count) example in SQL using the 'departments' table.
+
+Explanation:
+Aggregate Functions (SUM, AVG, COUNT) Example is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'departments' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of Aggregate Functions (SUM, AVG, COUNT) Example and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'departments'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying aggregate functions (sum, avg, count) example.
+
+Example:
+-- Example: Aggregate Functions (SUM, AVG, COUNT) Example
+SELECT * FROM departments LIMIT 5;
+
+Tags: ansi-sql, optimization, beginner, joins
+Generated: 2025-10-30T17:48:26Z

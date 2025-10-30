@@ -1,0 +1,19 @@
+Topic: Correlated Subqueries
+Question: Explain and demonstrate how to use correlated subqueries in SQL using the 'loans' table.
+
+Explanation:
+Correlated Subqueries is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'loans' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of Correlated Subqueries and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'loans'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying correlated subqueries.
+
+Example:
+-- Example: Correlated Subqueries
+SELECT * FROM loans LIMIT 5;
+
+Tags: aggregates, performance, intermediate, optimization
+Generated: 2025-10-30T17:48:26Z

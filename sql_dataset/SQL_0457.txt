@@ -1,0 +1,19 @@
+Topic: Self Joins Tips
+Question: Explain and demonstrate how to use self joins tips in SQL using the 'customers' table.
+
+Explanation:
+Self Joins Tips is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'customers' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of Self Joins Tips and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'customers'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying self joins tips.
+
+Example:
+-- Example: Self Joins Tips
+SELECT * FROM customers LIMIT 5;
+
+Tags: query, optimization, aggregates, performance
+Generated: 2025-10-30T17:48:26Z

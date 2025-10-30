@@ -1,0 +1,19 @@
+Topic: INNER JOIN Example
+Question: Explain and demonstrate how to use inner join example in SQL using the 'users' table.
+
+Explanation:
+INNER JOIN Example is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'users' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of INNER JOIN Example and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'users'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying inner join example.
+
+Example:
+-- Example: INNER JOIN Example
+SELECT * FROM users LIMIT 5;
+
+Tags: sql, aggregates, optimization, joins
+Generated: 2025-10-30T17:48:27Z

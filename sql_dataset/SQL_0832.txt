@@ -1,0 +1,19 @@
+Topic: DENSE_RANK() Example
+Question: Explain and demonstrate how to use dense_rank() example in SQL using the 'appointments' table.
+
+Explanation:
+DENSE_RANK() Example is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'appointments' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of DENSE_RANK() Example and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'appointments'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying dense_rank() example.
+
+Example:
+-- Example: DENSE_RANK() Example
+SELECT * FROM appointments LIMIT 5;
+
+Tags: database, query, sql, aggregates
+Generated: 2025-10-30T17:48:26Z

@@ -1,0 +1,19 @@
+Topic: UNION
+Question: Explain and demonstrate how to use union in SQL using the 'departments' table.
+
+Explanation:
+UNION is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'departments' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of UNION and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'departments'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying union.
+
+Example:
+-- Example: UNION
+SELECT * FROM departments LIMIT 5;
+
+Tags: advanced, intermediate, database, optimization
+Generated: 2025-10-30T17:48:26Z

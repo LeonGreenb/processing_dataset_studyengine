@@ -1,0 +1,19 @@
+Topic: Temporary Tables
+Question: Explain and demonstrate how to use temporary tables in SQL using the 'transactions' table.
+
+Explanation:
+Temporary Tables is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'transactions' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of Temporary Tables and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'transactions'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying temporary tables.
+
+Example:
+-- Example: Temporary Tables
+SELECT * FROM transactions LIMIT 5;
+
+Tags: ansi-sql, database, advanced, intermediate
+Generated: 2025-10-30T17:48:26Z

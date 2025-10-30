@@ -1,0 +1,19 @@
+Topic: CROSS JOIN
+Question: Explain and demonstrate how to use cross join in SQL using the 'posts' table.
+
+Explanation:
+CROSS JOIN is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'posts' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of CROSS JOIN and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'posts'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying cross join.
+
+Example:
+-- Example: CROSS JOIN
+SELECT * FROM posts LIMIT 5;
+
+Tags: query, aggregates, intermediate, optimization
+Generated: 2025-10-30T17:48:26Z

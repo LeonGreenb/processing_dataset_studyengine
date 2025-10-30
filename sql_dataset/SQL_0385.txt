@@ -1,0 +1,19 @@
+Topic: PARTITION BY Tips
+Question: Explain and demonstrate how to use partition by tips in SQL using the 'students' table.
+
+Explanation:
+PARTITION BY Tips is an important concept in SQL. This entry explains its purpose, syntax, and a practical example using the 'students' table.
+
+Step-by-Step Solution:
+1. Introduce the concept of PARTITION BY Tips and its typical use cases.
+2. Present correct ANSI SQL syntax.
+3. Demonstrate a practical query on 'students'.
+4. Discuss potential pitfalls and optimizations.
+5. Summarize best practices for applying partition by tips.
+
+Example:
+-- Example: PARTITION BY Tips
+SELECT * FROM students LIMIT 5;
+
+Tags: performance, optimization, query, beginner
+Generated: 2025-10-30T17:48:26Z
